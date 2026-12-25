@@ -7,7 +7,7 @@ Estudante de Banco de Dados | SQL • Modelagem Relacional (3FN) • SQLite • 
 
 ### 🚀 Sobre Mim
 
-- 🎓 Cursando Tecnólogo em Banco de Dados na UNINTER (com base de três anos em Análise e Desenvolvimento de Sistemas).
+- 🎓 Cursando Tecnólogo em Banco de Dados na UNINTER (com  base prévia em Análise e Desenvolvimento de Sistemas).
 - 🎯 Focado em Modelagem Relacional (3FN), Linguagem SQL (DDL/DML/DQL), integridade referencial, regras no SGBD (Triggers e Views) e scripts de carga em Python (`sqlite3`, `csv`).
 - 💼 Em busca de oportunidades de Estágio em Banco de Dados ou Dados a partir de janeiro de 2027.
 - 🌎 Idiomas: Português (Nativo), Inglês (Avançado) e Japonês (Estudo ativo).
